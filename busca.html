@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Busca | Retrô 10</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a href="index.html" class="logo-wrap">
+      <img src="assets/logo.png" alt="Retrô 10">
+      <span>RETRÔ 10</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="sobre.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-icons">
+      <a href="busca.html" class="active">Buscar</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pedidos.html">Pedidos</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <h1>Buscar Produtos</h1>
+  <p>Encontre a camisa lendária que você procura.</p>
+</section>
+
+<div class="shop-layout container">
+  <aside class="filters">
+    <h3>Filtrar por</h3>
+    <div class="filter-group">
+      <label>Clube</label>
+      <select><option>Todos</option><option>Real Madrid</option><option>Chelsea</option><option>Barcelona</option></select>
+    </div>
+    <div class="filter-group">
+      <label>Tamanho</label>
+      <select><option>Todos</option><option>P</option><option>M</option><option>G</option></select>
+    </div>
+    <div class="filter-group">
+      <label>Faixa de Preço</label>
+      <input type="range" min="0" max="1000">
+    </div>
+    <button class="btn btn-purple" style="width:100%">Aplicar Filtros</button>
+  </aside>
+
+  <div>
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar por jogador, time ou temporada..." value="CR7">
+      <button class="btn btn-gold">Buscar</button>
+    </div>
+    <div class="results-count">Lorem ipsum — 6 resultados encontrados para "CR7"</div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <div class="product-thumb"><span class="tag">-20%</span>Real Madrid 18/19</div>
+        <div class="product-info"><div class="club">Real Madrid</div><h3>Camisa Azul CR7 18/19</h3><div class="price"><span class="old">R$ 499</span>R$ 399</div></div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Man Utd 07/08</div>
+        <div class="product-info"><div class="club">Manchester United</div><h3>Camisa CR7 Champions</h3><div class="price">R$ 469</div></div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb">Juventus 19/20</div>
+        <div class="product-info"><div class="club">Juventus</div><h3>Camisa CR7 Estreia</h3><div class="price">R$ 389</div></div>
+      </div>
+      <div class="product-card">
+        <div class="product-thumb"><span class="tag">Raro</span>Portugal 2016</div>
+        <div class="product-info"><div class="club">Seleção Portugal</div><h3>Camisa CR7 Eurocopa</h3><div class="price">R$ 349</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h4>RETRÔ 10</h4><li>Lorem ipsum dolor sit amet, camisas de colecionador desde 2020.</li></div>
+    <div><h4>Institucional</h4><ul><li><a href="sobre.html">Quem Somos</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+    <div><h4>Minha Conta</h4><ul><li><a href="cadastro.html">Cadastro</a></li><li><a href="pedidos.html">Pedidos</a></li></ul></div>
+    <div><h4>Contato</h4><ul><li>contato@retro10.com</li><li>(31) 99999-0000</li></ul></div>
+  </div>
+  <div class="footer-bottom">© 2026 Retrô 10 — Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>

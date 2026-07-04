@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meus Pedidos | Retrô 10</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-grid">
+    <a href="index.html" class="logo-wrap">
+      <img src="assets/logo.png" alt="Retrô 10">
+      <span>RETRÔ 10</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="produtos.html">Produtos</a></li>
+        <li><a href="sobre.html">Quem Somos</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+    <div class="header-icons">
+      <a href="busca.html">Buscar</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="pedidos.html" class="active">Pedidos</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <h1>Meus Pedidos</h1>
+  <p>Itens no seu carrinho, prontos para finalizar.</p>
+</section>
+
+<div class="orders-layout container">
+  <div>
+    <div class="order-item">
+      <div class="thumb-sm"></div>
+      <div>
+        <div class="club">Real Madrid</div>
+        <h4>Camisa Azul CR7 18/19 — Tam. M</h4>
+      </div>
+      <div class="qty-control small"><button type="button">−</button><input type="number" value="1" min="1"><button type="button">+</button></div>
+      <div class="price">R$ 399</div>
+      <a href="#" class="remove-link">Remover</a>
+    </div>
+
+    <div class="order-item">
+      <div class="thumb-sm"></div>
+      <div>
+        <div class="club">Chelsea FC</div>
+        <h4>Camisa Havertz Final UCL — Tam. G</h4>
+      </div>
+      <div class="qty-control small"><button type="button">−</button><input type="number" value="2" min="1"><button type="button">+</button></div>
+      <div class="price">R$ 918</div>
+      <a href="#" class="remove-link">Remover</a>
+    </div>
+
+    <div class="order-item">
+      <div class="thumb-sm"></div>
+      <div>
+        <div class="club">Barcelona</div>
+        <h4>Camisa Messi Treble — Tam. P</h4>
+      </div>
+      <div class="qty-control small"><button type="button">−</button><input type="number" value="1" min="1"><button type="button">+</button></div>
+      <div class="price">R$ 529</div>
+      <a href="#" class="remove-link">Remover</a>
+    </div>
+  </div>
+
+  <div class="summary-card">
+    <h3 style="margin-bottom:16px;">Resumo do Pedido</h3>
+    <div class="summary-row"><span>Subtotal</span><span>R$ 1.846,00</span></div>
+    <div class="summary-row"><span>Frete</span><span>Grátis</span></div>
+    <div class="summary-row">
+      <span>Cupom</span>
+    </div>
+    <div class="search-bar" style="margin-bottom:14px;">
+      <input type="text" placeholder="Código promocional">
+      <button class="btn btn-purple">Aplicar</button>
+    </div>
+    <div class="summary-row total"><span>Total</span><span>R$ 1.846,00</span></div>
+    <button class="btn btn-gold" style="width:100%; margin-top:14px;">Finalizar Compra</button>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div><h4>RETRÔ 10</h4><li>Lorem ipsum dolor sit amet, camisas de colecionador desde 2020.</li></div>
+    <div><h4>Institucional</h4><ul><li><a href="sobre.html">Quem Somos</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+    <div><h4>Minha Conta</h4><ul><li><a href="cadastro.html">Cadastro</a></li><li><a href="pedidos.html">Pedidos</a></li></ul></div>
+    <div><h4>Contato</h4><ul><li>contato@retro10.com</li><li>(31) 99999-0000</li></ul></div>
+  </div>
+  <div class="footer-bottom">© 2026 Retrô 10 — Todos os direitos reservados.</div>
+</footer>
+
+</body>
+</html>
